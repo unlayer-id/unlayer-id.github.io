@@ -1,0 +1,68 @@
+/* Situs Unlayer: satu file gaya untuk beranda, privasi, dan syarat. Warna dari Brand/warna-v01.md (Bara Penasaran). */
+:root {
+  --latar: #14110F;
+  --kartu: #1D1916;
+  --garis: #2E2823;
+  --teks: #F3EEE7;
+  --redup: #AAA298;
+  --aksen: #FF9B63;
+  --aksen-tua: #EE6A2F;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--latar);
+  color: var(--teks);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--aksen); text-underline-offset: 3px; }
+a:hover { color: var(--teks); }
+a:focus-visible { outline: 2px solid var(--aksen); outline-offset: 3px; border-radius: 4px; }
+.wadah { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+header { border-bottom: 1px solid var(--garis); }
+header .wadah { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+.merek { display: flex; align-items: center; gap: 10px; color: var(--teks); text-decoration: none; font-weight: 700; font-size: 19px; letter-spacing: .01em; }
+.merek img { width: 34px; height: 34px; }
+nav { display: flex; gap: 20px; font-size: 15px; }
+nav a { color: var(--redup); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { color: var(--teks); }
+
+.pembuka { padding: 72px 0 56px; text-align: center; }
+.pembuka img { width: 150px; height: 150px; }
+.pembuka h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.1; margin: 20px 0 12px; letter-spacing: -.01em; }
+.pembuka .tagline { font-size: 21px; color: var(--aksen); margin: 0; font-weight: 600; }
+.pembuka .tagline-id { color: var(--redup); margin: 4px 0 0; }
+.pembuka .ringkas { max-width: 560px; margin: 28px auto 0; color: var(--redup); }
+
+section { padding: 40px 0; border-top: 1px solid var(--garis); }
+h2 { font-size: 24px; margin: 0 0 16px; }
+h3 { font-size: 18px; margin: 28px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.redup { color: var(--redup); }
+
+.format { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; padding: 0; list-style: none; }
+.format li { background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; padding: 16px 18px; margin: 0; }
+.format strong { display: block; color: var(--teks); }
+.format span { color: var(--redup); font-size: 15px; }
+
+.kanal { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+.kanal li { margin: 0; }
+.kanal a { display: inline-block; padding: 9px 16px; border: 1px solid var(--garis); border-radius: 999px; background: var(--kartu); color: var(--teks); text-decoration: none; font-size: 15px; }
+.kanal a:hover { border-color: var(--aksen); }
+
+.dokumen { padding: 48px 0 24px; }
+.dokumen h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; margin: 0 0 6px; }
+.dokumen .tanggal { color: var(--redup); margin-bottom: 28px; }
+
+footer { border-top: 1px solid var(--garis); padding: 28px 0 40px; color: var(--redup); font-size: 15px; }
+footer .wadah { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+footer a { color: var(--redup); }
+
+@media (max-width: 520px) {
+  nav { gap: 14px; font-size: 14px; }
+  .merek span { display: none; }
+}
