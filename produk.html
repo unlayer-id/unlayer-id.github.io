@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produk di Video Unlayer</title>
+<meta name="description" content="Produk yang muncul di video Unlayer, per episode.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+<style>
+  .episode { background: var(--kartu); border: 1px solid var(--garis); border-radius: 14px; padding: 18px 20px; margin: 0 0 14px; }
+  .episode h2 { font-size: 20px; margin: 0 0 12px; }
+  .episode h2 span { color: var(--aksen); margin-right: 8px; }
+  .produk { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 10px 0; border-top: 1px solid var(--garis); }
+  .produk:first-of-type { border-top: 0; padding-top: 0; }
+  .beli { display: inline-block; padding: 9px 18px; border-radius: 999px; background: var(--aksen-tua); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; white-space: nowrap; }
+  .beli:hover { background: var(--aksen); color: var(--latar); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wadah">
+    <a class="merek" href="./"><img src="logo.svg" alt=""><span>Unlayer</span></a>
+    <nav aria-label="Main">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wadah dokumen">
+  <h1>Produk di video Unlayer</h1>
+  <p class="redup">Cari nomor episode yang kamu tonton (misalnya #001), lalu ketuk Beli.</p>
+  <div id="daftar"><p class="redup">Memuat…</p></div>
+  <p class="redup"><small>Tautan di halaman ini adalah tautan afiliasi. Unlayer bisa mendapat komisi dari pembelian lewat tautan ini, tanpa biaya tambahan untukmu. Harga dan stok mengikuti toko.</small></p>
+</main>
+
+<footer>
+  <div class="wadah">
+    <span>© 2026 Unlayer · Indonesia</span>
+    <span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></span>
+  </div>
+</footer>
+
+<script>
+// Bio TikTok/IG menautkan ke produk.html?dari=<kanal>, supaya laporan Shopee tahu klik datang dari kanal mana.
+const dari = new URLSearchParams(location.search).get('dari')
+const el = (tag, isi, kelas) => { const e = document.createElement(tag); if (isi) e.textContent = isi; if (kelas) e.className = kelas; return e }
+fetch('produk.json', { cache: 'no-cache' }).then(r => r.json()).then(({ episode }) => {
+  const daftar = document.getElementById('daftar')
+  daftar.replaceChildren()
+  episode.sort((a, b) => b.id.localeCompare(a.id)).forEach(ep => {
+    const kartu = el('section', null, 'episode')
+    kartu.id = ep.id
+    const judul = el('h2')
+    judul.append(el('span', '#' + ep.id.replace(/\D/g, '')), ep.judul)
+    kartu.append(judul)
+    for (const p of ep.produk) {
+      const tautan = p.tautan[dari] ?? Object.values(p.tautan)[0]
+      const baris = el('div', null, 'produk')
+      const beli = el('a', 'Beli di ' + p.toko, 'beli')
+      beli.href = tautan
+      beli.rel = 'sponsored noopener'
+      baris.append(el('span', p.nama), beli)
+      kartu.append(baris)
+    }
+    daftar.append(kartu)
+  })
+}).catch(() => { document.getElementById('daftar').replaceChildren(el('p', 'Daftar produk belum bisa dimuat. Coba lagi sebentar lagi.', 'redup')) })
+</script>
+</body>
+</html>
