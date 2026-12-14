@@ -31,7 +31,7 @@
 
 <main class="wadah dokumen">
   <h1>Produk di video Unlayer</h1>
-  <p class="redup">Cari nomor episode yang kamu tonton (misalnya #001), lalu ketuk Beli.</p>
+  <p class="redup">Cari nomor episode yang kamu tonton (misalnya #1), lalu ketuk Beli.</p>
   <div id="daftar"><p class="redup">Memuat…</p></div>
   <p class="redup"><small>Tautan di halaman ini adalah tautan afiliasi. Unlayer bisa mendapat komisi dari pembelian lewat tautan ini, tanpa biaya tambahan untukmu. Harga dan stok mengikuti toko.</small></p>
 </main>
@@ -50,11 +50,12 @@ const el = (tag, isi, kelas) => { const e = document.createElement(tag); if (isi
 fetch('produk.json', { cache: 'no-cache' }).then(r => r.json()).then(({ episode }) => {
   const daftar = document.getElementById('daftar')
   daftar.replaceChildren()
-  episode.sort((a, b) => b.id.localeCompare(a.id)).forEach(ep => {
+  // nomor = nomor tayang publik (Bongkar #N); id UNL hanya kunci internal dan tidak ditampilkan
+  episode.sort((a, b) => b.nomor - a.nomor).forEach(ep => {
     const kartu = el('section', null, 'episode')
-    kartu.id = ep.id
+    kartu.id = String(ep.nomor)
     const judul = el('h2')
-    judul.append(el('span', '#' + ep.id.replace(/\D/g, '')), ep.judul)
+    judul.append(el('span', '#' + ep.nomor), ep.judul)
     kartu.append(judul)
     for (const p of ep.produk) {
       const tautan = p.tautan[dari] ?? Object.values(p.tautan)[0]
