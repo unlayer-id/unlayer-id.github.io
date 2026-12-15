@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kredit Aset 3D · Unlayer</title>
+<meta name="description" content="Model 3D, tekstur, dan HDRI dari pihak lain yang dipakai di video Unlayer, beserta pembuat dan lisensinya.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
+<style>
+  .ringkas { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
+  .ringkas li { background: var(--kartu); border: 1px solid var(--garis); border-radius: 12px; padding: 10px 14px; }
+  .ringkas b { display: block; font-size: 22px; color: var(--aksen); }
+  .sumber { background: var(--kartu); border: 1px solid var(--garis); border-radius: 14px; padding: 18px 20px; margin: 0 0 14px; }
+  .sumber h2 { font-size: 20px; margin: 0 0 10px; }
+  .sumber ul { margin: 0; padding-left: 18px; }
+  .sumber li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wadah">
+    <a class="merek" href="./"><img src="logo.svg" alt=""><span>Unlayer</span></a>
+    <nav aria-label="Main">
+      <a href="./">Home</a>
+      <a href="kredit.html" aria-current="page">Credits</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wadah dokumen">
+  <h1>Kredit aset 3D</h1>
+  <p class="redup">Benda utama yang dibedah di video Unlayer kami bangun sendiri. Lingkungan dan benda pendukungnya memakai karya orang lain di bawah ini. Terima kasih untuk para pembuatnya.</p>
+  <ul class="ringkas" id="ringkas"></ul>
+  <div id="daftar"><p class="redup">Memuat…</p></div>
+  <p class="redup"><small>Karya berlisensi <a href="https://creativecommons.org/licenses/by/4.0/deed.id">CC BY 4.0</a> dipakai dengan menyebut pembuatnya; sebagian disesuaikan (ukuran, warna, pencahayaan) untuk video. Karya <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.id">CC0</a> bebas dipakai tanpa syarat, tetap kami sebut sebagai terima kasih.</small></p>
+</main>
+
+<footer>
+  <div class="wadah">
+    <span>© 2026 Unlayer · Indonesia</span>
+    <span><a href="kredit.html">Credits</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></span>
+  </div>
+</footer>
+
+<script>
+// kredit.json diisi otomatis oleh alat produksi kantor (produksi/aset.mjs kredit) tiap episode memakai aset gudang
+const LISENSI = { 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/' }
+const el = (tag, isi, kelas) => { const e = document.createElement(tag); if (isi) e.textContent = isi; if (kelas) e.className = kelas; return e }
+const tautan = (teks, href) => { const a = el('a', teks); a.href = href; a.rel = 'noopener'; return a }
+fetch('kredit.json', { cache: 'no-cache' }).then(r => r.json()).then(({ aset }) => {
+  if (!aset.length) { document.getElementById('daftar').replaceChildren(el('p', 'Belum ada karya pihak lain di video yang sudah tayang.', 'redup')); return }
+  const grup = {}
+  for (const a of aset) (grup[a.sumber] ??= []).push(a)
+  const urut = Object.entries(grup).sort((x, y) => y[1].length - x[1].length)
+  document.getElementById('ringkas').replaceChildren(...urut.map(([s, d]) => { const li = el('li'); li.append(el('b', String(d.length)), s); return li }))
+  document.getElementById('daftar').replaceChildren(...urut.map(([s, d]) => {
+    const kartu = el('section', null, 'sumber'), ul = el('ul')
+    kartu.append(el('h2', s), ul)
+    for (const a of d.sort((x, y) => x.judul.localeCompare(y.judul))) {
+      const li = el('li')
+      li.append(tautan(a.judul, a.url), ` oleh ${a.kreator || 'tidak disebut'} · `, LISENSI[a.lisensi] ? tautan(a.lisensi, LISENSI[a.lisensi]) : a.lisensi)
+      ul.append(li)
+    }
+    return kartu
+  }))
+}).catch(() => { document.getElementById('daftar').replaceChildren(el('p', 'Daftar kredit belum bisa dimuat. Coba lagi sebentar lagi.', 'redup')) })
+</script>
+</body>
+</html>
