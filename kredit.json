@@ -9,7 +9,8 @@
    "episode": [
     "UNL-007",
     "UNL-004",
-    "UNL-018"
+    "UNL-018",
+    "UNL-019"
    ]
   },
   {
@@ -310,6 +311,76 @@
    "url": "https://polyhaven.com/a/wooden_crate_02",
    "episode": [
     "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Brick Pavement",
+   "kreator": "Charlotte Baglioni",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/brick_pavement",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Anti Slip Concrete",
+   "kreator": "Charlotte Baglioni",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/anti_slip_concrete",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Plac Wolnosci",
+   "kreator": "Grzegorz Wronkowski",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/plac_wolnosci",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "University Workshop",
+   "kreator": "Savva Zakharov",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/university_workshop",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Metal Toolbox",
+   "kreator": "Mateusz Sadek",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/metal_toolbox",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Tool Cart",
+   "kreator": "Savva Zakharov",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/tool_cart",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "furniture_workbench_modular_b01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-019"
    ]
   }
  ]
