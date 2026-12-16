@@ -8,7 +8,8 @@
    "url": "https://polyhaven.com/a/beige_wall_001",
    "episode": [
     "UNL-007",
-    "UNL-004"
+    "UNL-004",
+    "UNL-018"
    ]
   },
   {
@@ -139,6 +140,176 @@
    "episode": [
     "UNL-007",
     "UNL-004"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Vintage Oil Lamp",
+   "kreator": "Monsta3D",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/vintage_oil_lamp",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Treasure Chest",
+   "kreator": "Rico Cilliers",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/treasure_chest",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Wooden Barrels 01",
+   "kreator": "James Ray Cock",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/wooden_barrels_01",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Wooden Crate 01",
+   "kreator": "James Ray Cock",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/wooden_crate_01",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Wooden Bookshelf Worn",
+   "kreator": "Ulan Cabanilla",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/wooden_bookshelf_worn",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Fancy Picture Frame 01",
+   "kreator": "Rob Tuytel, Rico Cilliers",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/fancy_picture_frame_01",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Fancy Picture Frame 02",
+   "kreator": "Rob Tuytel, Rico Cilliers",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Dutch Ship Large 01",
+   "kreator": "James Ray Cock, Rico Cilliers, Nicolò Zubbini",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/dutch_ship_large_01",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Kloofendal Overcast (Pure Sky)",
+   "kreator": "Greg Zaal",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Dark Wooden Planks",
+   "kreator": "Amal Kumar",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/dark_wooden_planks",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Old Wood Floor",
+   "kreator": "Guillaume Monsergent",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/old_wood_floor",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Brown Leather",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/brown_leather",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Decrepit Wallpaper",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/decrepit_wallpaper",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "book_open_a01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Whispers of Ink – Antique Quill & Inkwell",
+   "kreator": "mana5677",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/whispers-of-ink-antique-quill-inkwell-f736072deb0a47ce893c7e30328ad3a1",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Patterned Cobblestone",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/patterned_cobblestone",
+   "episode": [
+    "UNL-018"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Wooden Crate 02",
+   "kreator": "James Ray Cock, Jurita Burger",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/wooden_crate_02",
+   "episode": [
+    "UNL-018"
    ]
   }
  ]
