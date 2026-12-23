@@ -422,6 +422,36 @@
    "episode": [
     "UNL-019"
    ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Asphalt 02",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/asphalt_02",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "yamaha Soulgt 125",
+   "kreator": "sanwas123",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/yamaha-soulgt-125-9a286be7159d417ab0c4760f32d07699",
+   "episode": [
+    "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Neuer Zollhof",
+   "kreator": "Greg Zaal",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/neuer_zollhof",
+   "episode": [
+    "UNL-019"
+   ]
   }
  ]
 }
