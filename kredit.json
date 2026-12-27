@@ -10,7 +10,8 @@
     "UNL-007",
     "UNL-004",
     "UNL-018",
-    "UNL-019"
+    "UNL-019",
+    "UNL-021"
    ]
   },
   {
@@ -43,7 +44,8 @@
    "url": "https://polyhaven.com/a/long_white_tiles",
    "episode": [
     "UNL-007",
-    "UNL-004"
+    "UNL-004",
+    "UNL-021"
    ]
   },
   {
@@ -118,7 +120,8 @@
    "url": "https://research.google/blog/scanned-objects-by-google-research-a-dataset-of-3d-scanned-common-household-items/",
    "episode": [
     "UNL-007",
-    "UNL-004"
+    "UNL-004",
+    "UNL-021"
    ]
   },
   {
@@ -240,7 +243,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/dark_wooden_planks",
    "episode": [
-    "UNL-018"
+    "UNL-018",
+    "UNL-021"
    ]
   },
   {
@@ -351,7 +355,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/university_workshop",
    "episode": [
-    "UNL-019"
+    "UNL-019",
+    "UNL-021"
    ]
   },
   {
@@ -553,6 +558,66 @@
    "url": "https://polyhaven.com/a/metal_plate_02",
    "episode": [
     "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Brown Floor Tilles",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/brown_floor_tiles",
+   "episode": [
+    "UNL-021"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Potted Plant 02",
+   "kreator": "Rico Cilliers",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/potted_plant_02",
+   "episode": [
+    "UNL-021"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Metal Jug",
+   "kreator": "Anzor Lezhava",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/metal_jug",
+   "episode": [
+    "UNL-021"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "food_produce_carrot_f01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-021"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Cabbage",
+   "kreator": "Meerschaum Digital",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/cabbage-654306fc3ae344c7b9e7a9a40faca45b",
+   "episode": [
+    "UNL-021"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Painted wooden kitchen cabinet",
+   "kreator": "Peter Nox",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/painted-wooden-kitchen-cabinet-90005a6795244053a49c3eb525d0abb4",
+   "episode": [
+    "UNL-021"
    ]
   }
  ]
