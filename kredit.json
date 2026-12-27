@@ -250,7 +250,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/old_wood_floor",
    "episode": [
-    "UNL-018"
+    "UNL-018",
+    "UNL-026"
    ]
   },
   {
@@ -430,7 +431,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/asphalt_02",
    "episode": [
-    "UNL-019"
+    "UNL-019",
+    "UNL-026"
    ]
   },
   {
@@ -451,6 +453,106 @@
    "url": "https://polyhaven.com/a/neuer_zollhof",
    "episode": [
     "UNL-019"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Honda Vario 150 0",
+   "kreator": "seenkonkgrng",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/honda-vario-150-0-7092ec8980ff4190845fd441918d89f5",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Bicolour Gravel",
+   "kreator": "Dimitrios Savva",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Brown Mud Rocks 01",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/brown_mud_rocks_01",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Granular Concrete",
+   "kreator": "Dario Barresi, Michael Jenkins",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/granular_concrete",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Dirty Shovel",
+   "kreator": "tediuminteractive",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/dirty-shovel-7cf472435d454bbcad276fa4fc7ca832",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Excavated Soil Wall",
+   "kreator": "Amal Kumar",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/excavated_soil_wall",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Autumn Road",
+   "kreator": "Sergej Majboroda",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/autumn_road",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Dry Decay Leaves",
+   "kreator": "Amal Kumar",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/dry_decay_leaves",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Asphalt Pit Lane",
+   "kreator": "Dimitrios Savva",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/asphalt_pit_lane",
+   "episode": [
+    "UNL-026"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Metal Plate 02",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/metal_plate_02",
+   "episode": [
+    "UNL-026"
    ]
   }
  ]
