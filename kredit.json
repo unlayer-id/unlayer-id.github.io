@@ -260,7 +260,8 @@
    "url": "https://polyhaven.com/a/old_wood_floor",
    "episode": [
     "UNL-018",
-    "UNL-026"
+    "UNL-026",
+    "UNL-038"
    ]
   },
   {
@@ -496,7 +497,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/brown_mud_rocks_01",
    "episode": [
-    "UNL-026"
+    "UNL-026",
+    "UNL-038"
    ]
   },
   {
@@ -930,6 +932,76 @@
    "kreator": "grodan",
    "lisensi": "CC BY 4.0",
    "url": "https://sketchfab.com/3d-models/raw-chicken-wing-3d-model-fb9ece8ad1e64e47b00e19dea67ff96c",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Coconut Palm",
+   "kreator": "evolveduk",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/coconut-palm-26e787f2ff2e4c0fb004c3b0210805a3",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Banana Plant",
+   "kreator": "evolveduk",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/banana-plant-85695b82c7ba4b3497a663616cc3bf25",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Scooter Motorcycle",
+   "kreator": "NORBERTO-3D",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/scooter-motorcycle-53474287ff1045e49f82819f50b8736f",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Piaggio SI Scooter",
+   "kreator": "Tomaso",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/piaggio-si-scooter-fe75689a108744b7acf5003d677d4c8e",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Honda Super Cub C70 Custom",
+   "kreator": "drcrazzie",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/honda-super-cub-c70-custom-4d05b4cd14c04bfbaccfbca6e59fcc14",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Honda PCX",
+   "kreator": "DevanirGrau",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/honda-pcx-cb4b2c153e204b88bd3848af1157eb47",
+   "episode": [
+    "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Motorcycle Bonda",
+   "kreator": "TraianDumbrava",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/motorcycle-bonda-290e77e5a7f44a47aa76910e59dfc806",
    "episode": [
     "UNL-038"
    ]
