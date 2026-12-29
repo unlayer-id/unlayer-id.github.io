@@ -11,7 +11,8 @@
     "UNL-004",
     "UNL-018",
     "UNL-019",
-    "UNL-021"
+    "UNL-021",
+    "UNL-025"
    ]
   },
   {
@@ -497,7 +498,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/granular_concrete",
    "episode": [
-    "UNL-026"
+    "UNL-026",
+    "UNL-025"
    ]
   },
   {
@@ -517,7 +519,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/excavated_soil_wall",
    "episode": [
-    "UNL-026"
+    "UNL-026",
+    "UNL-025"
    ]
   },
   {
@@ -618,6 +621,56 @@
    "url": "https://sketchfab.com/3d-models/painted-wooden-kitchen-cabinet-90005a6795244053a49c3eb525d0abb4",
    "episode": [
     "UNL-021"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Painted Wooden Nightstand",
+   "kreator": "Kirill Sannikov",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/painted_wooden_nightstand",
+   "episode": [
+    "UNL-025"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Alarm Clock 01",
+   "kreator": "Yann Kervran, James Ray Cock",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/alarm_clock_01",
+   "episode": [
+    "UNL-025"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Ikea idanas single bed",
+   "kreator": "ditovirnantio",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/ikea-idanas-single-bed-0ec37e3bb1b940c88ca2f73d274dcefb",
+   "episode": [
+    "UNL-025"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Standard Flip Flop",
+   "kreator": "carolinegiu",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/standard-flip-flop-cb423bc1276d4c209ddbf74dba4c5ab3",
+   "episode": [
+    "UNL-025"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Brick Wall 001",
+   "kreator": "Rob Tuytel, Dimitrios Savva",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/brick_wall_001",
+   "episode": [
+    "UNL-025"
    ]
   }
  ]
