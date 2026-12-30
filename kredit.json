@@ -592,7 +592,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/potted_plant_02",
    "episode": [
-    "UNL-021"
+    "UNL-021",
+    "UNL-035"
    ]
   },
   {
@@ -873,7 +874,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/potted_plant_04",
    "episode": [
-    "UNL-038"
+    "UNL-038",
+    "UNL-035"
    ]
   },
   {
@@ -1004,6 +1006,126 @@
    "url": "https://sketchfab.com/3d-models/motorcycle-bonda-290e77e5a7f44a47aa76910e59dfc806",
    "episode": [
     "UNL-038"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Office copier - Free 3D Model",
+   "kreator": "Horrd",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/office-copier-free-3d-model-7dbf5343536e4444a4f4789c89617959",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Sapele Veneer",
+   "kreator": "Jenelle van Heerden",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/sapele_veneer",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Natural Walnut Veneer",
+   "kreator": "Jenelle van Heerden",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/natural_walnut_veneer",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Large Floor Tiles 02",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/large_floor_tiles_02",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Painted Plaster Wall",
+   "kreator": "Amal Kumar",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/painted_plaster_wall",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "computer_monitor_office_a01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "computer_mouse_office_b01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "warehouse_chair_office_amf_black_a01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "NVIDIA SimReady",
+   "judul": "chair_office_fabric_manager_a01",
+   "kreator": "NVIDIA",
+   "lisensi": "CC BY 4.0",
+   "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Stationery Supplies",
+   "kreator": "Mateusz Sadek",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/stationery_supplies",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Clipboard",
+   "kreator": "ProgrammerOnCoffee",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/clipboard",
+   "episode": [
+    "UNL-035"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Poly Haven Studio",
+   "kreator": "Greg Zaal",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/poly_haven_studio",
+   "episode": [
+    "UNL-035"
    ]
   }
  ]
