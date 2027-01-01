@@ -13,7 +13,8 @@
     "UNL-019",
     "UNL-021",
     "UNL-025",
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -249,7 +250,8 @@
    "url": "https://polyhaven.com/a/dark_wooden_planks",
    "episode": [
     "UNL-018",
-    "UNL-021"
+    "UNL-021",
+    "UNL-039"
    ]
   },
   {
@@ -510,7 +512,8 @@
    "episode": [
     "UNL-026",
     "UNL-025",
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -532,7 +535,8 @@
    "episode": [
     "UNL-026",
     "UNL-025",
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -582,7 +586,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/brown_floor_tiles",
    "episode": [
-    "UNL-021"
+    "UNL-021",
+    "UNL-039"
    ]
   },
   {
@@ -593,7 +598,8 @@
    "url": "https://polyhaven.com/a/potted_plant_02",
    "episode": [
     "UNL-021",
-    "UNL-035"
+    "UNL-035",
+    "UNL-039"
    ]
   },
   {
@@ -694,7 +700,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/potted_plant_01",
    "episode": [
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -804,7 +811,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/corrugated_iron_02",
    "episode": [
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -814,7 +822,8 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/aerial_grass_rock",
    "episode": [
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -824,7 +833,8 @@
    "lisensi": "CC BY 4.0",
    "url": "https://sketchfab.com/3d-models/mango-tree-4b186052228d43d8b3fbb63213677de8",
    "episode": [
-    "UNL-038"
+    "UNL-038",
+    "UNL-039"
    ]
   },
   {
@@ -875,7 +885,8 @@
    "url": "https://polyhaven.com/a/potted_plant_04",
    "episode": [
     "UNL-038",
-    "UNL-035"
+    "UNL-035",
+    "UNL-039"
    ]
   },
   {
@@ -1125,7 +1136,98 @@
    "lisensi": "CC0",
    "url": "https://polyhaven.com/a/poly_haven_studio",
    "episode": [
-    "UNL-035"
+    "UNL-035",
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Red Laterite Soil Stones",
+   "kreator": "Amal Kumar",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/red_laterite_soil_stones",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Rock Face 03",
+   "kreator": "Dario Barresi, Rico Cilliers",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/rock_face_03",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Rock Face",
+   "kreator": "Greg Zaal, Dario Barresi",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/rock_face",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Cliff Side",
+   "kreator": "James Ray Cock, Jenelle van Heerden, Dario Barresi",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/cliff_side",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Brown Mud 02",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/brown_mud_02",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Tool Practice- Hoe",
+   "kreator": "Mateus Schwaab",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/tool-practice-hoe-fd508dade2bb4f7c9b56f01b29435b58",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Roller cone bit — Rock bit",
+   "kreator": "Kostroman",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/roller-cone-bit-rock-bit-b95d0c353a2c4fd09e6405db251672e4",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Sketchfab",
+   "judul": "Earth - 16k High Resolution",
+   "kreator": "c4m5ron",
+   "lisensi": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/earth-16k-high-resolution-e2f01432233b4c0983583ba5066af83d",
+   "episode": [
+    "UNL-039"
+   ]
+  },
+  {
+   "sumber": "Poly Haven",
+   "judul": "Snow 02",
+   "kreator": "Rob Tuytel",
+   "lisensi": "CC0",
+   "url": "https://polyhaven.com/a/snow_02",
+   "episode": [
+    "UNL-039"
    ]
   }
  ]
